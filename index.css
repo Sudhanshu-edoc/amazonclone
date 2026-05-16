@@ -1,0 +1,23 @@
+div{
+    width:20%;
+    height:500px;
+   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin: auto;
+    margin-top:250px
+}
+
+img{
+    width:60%;
+}
+input{
+    background-color: rgb(223, 221, 218);
+   border: none;
+   padding: 10px;
+}
+button{
+    background-color: rgb(233, 48, 48);
+    border: none;
+    color: white;
+    padding:10px;
+    width:57%;
+}
